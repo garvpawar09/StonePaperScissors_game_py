@@ -52,9 +52,3 @@ This project helped practice:
 * Basic game logic
 
 ---
-
-## 👨‍💻 Author
-
-**Garv Pawar**
-
-If you found this project helpful, consider giving it a ⭐ on GitHub.
